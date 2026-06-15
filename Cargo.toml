@@ -1,0 +1,16 @@
+[package]
+name = "bip139"
+version = "0.1.0"
+edition = "2024"
+description = "Reference implementation of BIP-139: Wallet Metadata Backup Format"
+license = "BSD-2-Clause"
+
+[dependencies]
+bitcoin = { version = "0.32", features = ["serde", "base64"] }
+miniscript = { version = "12", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[dev-dependencies]
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
